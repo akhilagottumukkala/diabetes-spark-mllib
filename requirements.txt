@@ -1,0 +1,3 @@
+pyspark>=3.5
+pandas
+# Java 8/11/17/21 must be installed (required by Spark)
